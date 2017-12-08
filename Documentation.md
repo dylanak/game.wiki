@@ -1,14 +1,14 @@
 <h1>Methods</h1>
-	<b><a href="https://github.com/dylanak/game/wiki/emptyFunction"><emptyFunction/b>>
-	<b><a href="https://github.com/dylanak/game/wiki/alwaysFalse">alwaysFalse</b>
-	<b><a href="https://github.com/dylanak/game/wiki/alwaysTrue">alwaysTrue</b>
-	<b><a href="https://github.com/dylanak/game/wiki/isPowerOfTwo">isPowerOfTwo</b>
-	<b><a href="https://github.com/dylanak/game/wiki/wrapDegrees">wrapDegrees</b>
-	<b><a href="https://github.com/dylanak/game/wiki/averageDegrees">averageDegrees</b>
-	<b><a href="https://github.com/dylanak/game/wiki/">wrapFunction</b>
-	<b><a href="https://github.com/dylanak/game/wiki/wrapEventListener">wrapEventListener</b>
-	<b><a href="https://github.com/dylanak/game/wiki/callSuper">callSuper</b>
-	<b><a href="https://github.com/dylanak/game/wiki/requestText">requestText</b>
+	<b><a href="https://github.com/dylanak/game/wiki/emptyFunction"><emptyFunction/b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/alwaysFalse">alwaysFalse</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/alwaysTrue">alwaysTrue</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/isPowerOfTwo">isPowerOfTwo</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/wrapDegrees">wrapDegrees</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/averageDegrees">averageDegrees</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/">wrapFunction</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/wrapEventListener">wrapEventListener</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/callSuper">callSuper</b><br>
+	<b><a href="https://github.com/dylanak/game/wiki/requestText">requestText</b><br>
 <h1>Classes</h1>
 <details>
 	<summary><b><a href="https://github.com/dylanak/game/wiki/ElementEventListener">ElementEventListener</b></summary>
