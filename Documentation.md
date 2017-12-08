@@ -1,4 +1,4 @@
-<h1>Methods</h1>
+<h1>Global Functions</h1>
 <li><b><a href="https://github.com/dylanak/game/wiki/emptyFunction">emptyFunction</b><br></li>
 <li><b><a href="https://github.com/dylanak/game/wiki/alwaysFalse">alwaysFalse</b><br></li>
 <li><b><a href="https://github.com/dylanak/game/wiki/alwaysTrue">alwaysTrue</b><br></li>
