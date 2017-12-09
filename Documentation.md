@@ -416,10 +416,10 @@
 	<hr>
 </details>
 <details>
-	<summary><b><a href="https://github.com/dylanak/game/wiki/OpenGLShaders">OpenGLShaders</b></summary>
+	<summary><b><a href="https://github.com/dylanak/game/wiki/GLSLShaders">GLSLShaders</b></summary>
 	<ul>
 	<details>
-		<summary><a href="https://github.com/dylanak/game/wiki/OpenGLShaders.prototype">prototype</a>(<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a>)</summary>
+		<summary><a href="https://github.com/dylanak/game/wiki/GLSLShaders.prototype">prototype</a>(<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object">Object</a>)</summary>
 		<ul>
 			Placeholder
 		</ul>
